@@ -556,6 +556,7 @@ img {
 }
 
 .device-frame {
+  position: relative;
   width: min(260px, 34vw);
   aspect-ratio: 552 / 1200;
   padding: 10px;
@@ -570,7 +571,21 @@ img {
   transform-style: preserve-3d;
 }
 
+.device-frame::before {
+  content: "";
+  position: absolute;
+  inset: -18px;
+  background-image: var(--shot);
+  background-position: center;
+  background-size: cover;
+  filter: blur(24px) saturate(1.22);
+  opacity: 0.42;
+  transform: scale(1.08);
+}
+
 .device-frame img {
+  position: relative;
+  z-index: 1;
   width: 100%;
   height: 100%;
   object-fit: cover;

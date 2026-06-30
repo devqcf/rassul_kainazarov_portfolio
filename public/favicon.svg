@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RK">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#171b23"/>
+      <stop offset="0.58" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="14" y1="16" x2="51" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#23d5ff"/>
+      <stop offset="0.48" stop-color="#00d39e"/>
+      <stop offset="1" stop-color="#ffb454"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.35" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#050506"/>
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="url(#bg)" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <path d="M12 49.5 49.5 12" stroke="url(#accent)" stroke-width="3.5" stroke-linecap="round" opacity="0.9" filter="url(#glow)"/>
+  <path d="M17.5 45.5V18h9.2c6.6 0 10.5 3.35 10.5 8.65 0 3.55-1.9 6.15-5.05 7.4l7.2 11.45h-7.1l-6.25-10.25h-2.1V45.5h-6.4Zm6.4-15.45h2.4c2.75 0 4.35-1.25 4.35-3.4 0-2.1-1.6-3.35-4.35-3.35h-2.4v6.75Z" fill="#f6f8fb"/>
+  <path d="M39.6 45.5 30 33.2 39.25 18h7.55l-9.55 14.85L48.5 45.5h-8.9Z" fill="#f6f8fb"/>
+</svg>

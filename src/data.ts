@@ -29,7 +29,7 @@ export const sceneImages = [
   "/assets/optimized/commanddeck-1.png",
   "/assets/optimized/priva-home.png",
   "/assets/optimized/plushdex-feed.png",
-  "/assets/optimized/krishaai-search.png",
+  "/assets/optimized/krishaai-search-mobile.jpg",
   "/assets/optimized/grandmaster-home.png",
   "/assets/optimized/shoq-screenshot.jpg",
   "/assets/optimized/later-detail.png",
@@ -60,7 +60,6 @@ export const projects: Project[] = [
       { label: "App Store", href: "https://apps.apple.com/kz/app/later-save-now-read-later/id6779813665" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=space.meoa.later" },
       { label: "Web", href: "https://later.meoa.space" },
-      { label: "GitHub", href: "https://github.com/devqcf/later" },
     ],
   },
   {
@@ -86,7 +85,6 @@ export const projects: Project[] = [
     links: [
       { label: "App Store", href: "https://apps.apple.com/kz/app/commanddeck-remote-for-mac/id6774549798" },
       { label: "Web", href: "https://commanddeck.meoa.space" },
-      { label: "GitHub", href: "https://github.com/devqcf/CommandMac" },
     ],
   },
   {
@@ -112,7 +110,6 @@ export const projects: Project[] = [
     links: [
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.rka.priva" },
       { label: "Web", href: "https://priva.meoa.space" },
-      { label: "GitHub", href: "https://github.com/devqcf/priva" },
     ],
   },
   {
@@ -120,14 +117,14 @@ export const projects: Project[] = [
     name: "PlushDex",
     headline: "Cozy collectible catalog with AI identification and a production release site.",
     summary:
-      "A Flutter collection app for plushies and figures, with capture/import flows, AI-assisted details, favorites, tags and polished product screenshots.",
+      "A Flutter collection app for plushies and figures, with capture/import flows, AI-assisted details, favorites and tags.",
     role: "Built app, release website, store assets, metadata and Play internal production pipeline.",
     stack: ["Flutter", "Dart", "AI identification", "RevenueCat", "Vercel", "Google Play", "App Store Connect"],
     proof: ["Production web live", "Google Play app record", "App Store Connect app record"],
     ru: {
       headline: "Уютный каталог коллекций с AI identification и production release site.",
       summary:
-        "Flutter-приложение для коллекционирования плюшевых игрушек и фигурок: capture/import, AI-assisted details, favorites, tags и polished product screenshots.",
+        "Flutter-приложение для коллекционирования плюшевых игрушек и фигурок: capture/import, AI-assisted details, favorites и tags.",
       role: "Собрал приложение, release website, store assets, metadata и Google Play pipeline.",
       proof: ["Production web live", "Google Play app record", "App Store Connect app record"],
     },
@@ -138,7 +135,6 @@ export const projects: Project[] = [
     links: [
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=space.meoa.plushdex" },
       { label: "Web", href: "https://plushdex.meoa.space" },
-      { label: "GitHub", href: "https://github.com/devqcf/PlushDex" },
     ],
   },
   {
@@ -159,12 +155,14 @@ export const projects: Project[] = [
     },
     status: "Live",
     category: "AI",
-    images: ["/assets/optimized/krishaai-search.png"],
+    images: [
+      "/assets/optimized/krishaai-search-mobile.jpg",
+      "/assets/optimized/krishaai-detail-mobile.jpg",
+      "/assets/optimized/krishaai-favorites-mobile.jpg",
+    ],
     accent: "#5ee1a9",
     links: [
       { label: "Web", href: "https://krisha-ai-rasul-kainazarovs-projects.vercel.app" },
-      { label: "GitHub Web", href: "https://github.com/devqcf/krisha-ai" },
-      { label: "GitHub iOS", href: "https://github.com/devqcf/KrishaAI" },
     ],
   },
   {
@@ -189,7 +187,6 @@ export const projects: Project[] = [
     accent: "#f0e54d",
     links: [
       { label: "Web", href: "https://app.grandmaster.club" },
-      { label: "GitHub", href: "https://github.com/devqcf/grandmaster_mobile" },
     ],
   },
   {
@@ -200,19 +197,19 @@ export const projects: Project[] = [
       "A Flutter mobile product for discovering sports events on a map, browsing community activities and managing event participation.",
     role: "Built mobile UI, maps, profile flows, event cards, filters and backend-connected screens.",
     stack: ["Flutter", "Dart", "Google Maps", "Geolocation", "REST API", "Provider", "Custom UI"],
-    proof: ["Released sports app codebase", "Map-heavy mobile UX", "GitHub project"],
+    proof: ["Released sports app codebase", "Map-heavy mobile UX", "Mobile product"],
     ru: {
       headline: "Sports events app с картами, community activity discovery и local event flows.",
       summary:
         "Flutter mobile product для поиска спортивных событий на карте, просмотра community activities и участия в событиях.",
       role: "Собрал mobile UI, maps, profile flows, event cards, filters и backend-connected screens.",
-      proof: ["Released sports app codebase", "Map-heavy mobile UX", "GitHub project"],
+      proof: ["Released sports app codebase", "Map-heavy mobile UX", "Mobile product"],
     },
     status: "Live",
     category: "Commercial",
     images: ["/assets/optimized/gotome-icon.png"],
     accent: "#2dd4ff",
-    links: [{ label: "GitHub", href: "https://github.com/devqcf/gotome_mobile" }],
+    links: [],
   },
   {
     id: "shoq",
@@ -256,7 +253,10 @@ export const projects: Project[] = [
     category: "Commercial",
     images: ["/assets/optimized/malina-icon.jpg"],
     accent: "#d5ff3f",
-    links: [{ label: "App Store", href: "https://apps.apple.com/kz/app/malin%D0%B0-group/id6498626634" }],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/kz/app/malin%D0%B0-group/id6498626634" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=kz.pinfinity.malinagroup&hl=ru" },
+    ],
   },
 ];
 

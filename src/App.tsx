@@ -1,12 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import {
-  ArrowUpRight,
   Bot,
   Braces,
   Check,
   Cpu,
   ExternalLink,
-  Github,
   Globe2,
   Layers3,
   Mail,
@@ -220,7 +218,6 @@ function HeroScene() {
 
 function LinkIcon({ label }: { label: string }) {
   const normalized = label.toLowerCase();
-  if (normalized.includes("github")) return <Github size={16} />;
   if (normalized.includes("store") || normalized.includes("play")) return <Store size={16} />;
   if (normalized.includes("web")) return <Globe2 size={16} />;
   return <ExternalLink size={16} />;
@@ -243,7 +240,11 @@ function ProjectVisuals({ project }: { project: Project }) {
   return (
     <div className={`visual-stack visual-stack-${Math.min(project.images.length, 3)}`}>
       {project.images.map((image, index) => (
-        <div className={`device-frame ${image.includes("krishaai") || image.includes("gotome") || image.includes("malina") ? "wide" : ""}`} key={image}>
+        <div
+          className={`device-frame ${image.includes("gotome") || image.includes("malina") ? "wide" : ""}`}
+          style={{ "--shot": `url(${image})` } as CSSProperties}
+          key={image}
+        >
           <img src={image} alt={`${project.name} screenshot ${index + 1}`} loading="lazy" />
         </div>
       ))}
@@ -525,11 +526,6 @@ function ContactSection({ lang }: { lang: Lang }) {
         <a href={`mailto:${copy.email}`} className="contact-link">
           <Mail size={19} />
           {copy.email}
-        </a>
-        <a href="https://github.com/devqcf" target="_blank" rel="noreferrer" className="contact-link">
-          <Github size={19} />
-          GitHub
-          <ArrowUpRight size={16} />
         </a>
       </div>
     </section>
