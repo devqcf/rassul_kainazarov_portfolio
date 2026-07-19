@@ -110,7 +110,11 @@ function HeroScene() {
     );
 
     const addDevice = (src: string, index: number) => {
-      const portrait = !src.includes("krishaai") && !src.includes("gotome") && !src.includes("malina");
+      const portrait =
+        !src.includes("krishaai") &&
+        !src.includes("gotome") &&
+        !src.includes("malina") &&
+        !src.includes("home-desktop");
       const width = portrait ? 1.08 : 2.3;
       const height = portrait ? 2.36 : 1.6;
       const group = new THREE.Group();
@@ -241,7 +245,9 @@ function ProjectVisuals({ project }: { project: Project }) {
     <div className={`visual-stack visual-stack-${Math.min(project.images.length, 3)}`}>
       {project.images.map((image, index) => (
         <div
-          className={`device-frame ${image.includes("gotome") || image.includes("malina") ? "wide" : ""}`}
+          className={`device-frame ${
+            image.includes("gotome") || image.includes("malina") || image.includes("home-desktop") ? "wide" : ""
+          }`}
           style={{ "--shot": `url(${image})` } as CSSProperties}
           key={image}
         >
@@ -564,7 +570,7 @@ export function App() {
       <ContactSection lang={lang} />
       <footer className="site-footer">
         <span>Rassul Kainazarov</span>
-        <span>Mobile · AI · MCP · Release Engineering</span>
+        <span>Mobile · AI · Full-stack · Release Engineering</span>
       </footer>
     </>
   );
