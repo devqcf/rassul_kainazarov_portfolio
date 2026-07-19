@@ -25,6 +25,7 @@ export type Project = {
 };
 
 export const sceneImages = [
+  "/assets/apps/musebeauty/home-desktop.png",
   "/assets/optimized/later-feed.png",
   "/assets/optimized/commanddeck-1.png",
   "/assets/optimized/priva-home.png",
@@ -36,6 +37,28 @@ export const sceneImages = [
 ];
 
 export const projects: Project[] = [
+  {
+    id: "musebeauty",
+    name: "MUSE Beauty",
+    headline: "Full-stack beauty commerce platform with 1,500+ products and automated inventory sync.",
+    summary:
+      "A production storefront for a professional cosmetics boutique in Aktobe, combining a branded shopping experience, live catalog, cart and checkout with an operations-ready commerce backend.",
+    role: "Built the Next.js storefront, Medusa backend and admin, Paloma365/Kaspi catalog sync, SEO, deployment pipeline and production infrastructure.",
+    stack: ["Next.js", "React", "Medusa v2", "PostgreSQL", "Redis", "Docker", "Coolify", "Paloma365", "Kaspi"],
+    proof: ["Live commerce at musebeauty.kz", "1,500+ products in production", "Inventory sync every 15 minutes"],
+    ru: {
+      headline: "Full-stack beauty commerce платформа с 1 500+ товарами и автоматической синхронизацией остатков.",
+      summary:
+        "Production-витрина для бутика профессиональной косметики в Актобе: брендовый shopping experience, живой каталог, корзина и checkout вместе с полноценным commerce backend.",
+      role: "Собрал Next.js storefront, Medusa backend и admin, синхронизацию каталога Paloma365/Kaspi, SEO, deployment pipeline и production infrastructure.",
+      proof: ["Live commerce на musebeauty.kz", "1 500+ товаров в production", "Синхронизация остатков каждые 15 минут"],
+    },
+    status: "Live",
+    category: "Flagship",
+    images: ["/assets/apps/musebeauty/home-desktop.png", "/assets/apps/musebeauty/store-mobile.png"],
+    accent: "#ee8481",
+    links: [{ label: "Web", href: "https://musebeauty.kz" }],
+  },
   {
     id: "later",
     name: "Later",
@@ -271,7 +294,7 @@ export const stackGroups = [
   },
   {
     title: "Backend & Infra",
-    items: ["REST APIs", "WebSocket", "Firebase", "Vercel", "CI/CD", "Fastlane", "App Store Connect", "Google Play"],
+    items: ["Medusa", "PostgreSQL", "Redis", "Docker", "Coolify", "REST APIs", "WebSocket", "Vercel", "CI/CD"],
   },
   {
     title: "Product",
@@ -280,7 +303,7 @@ export const stackGroups = [
 ];
 
 export const results = [
-  { value: "9", label: "live products in the portfolio" },
+  { value: "10", label: "live products in the portfolio" },
   { value: "7", label: "App Store Connect records managed" },
   { value: "8", label: "Google Play apps accessible" },
   { value: "6", label: "Vercel production surfaces shipped" },
@@ -325,9 +348,9 @@ export const uiCopy = {
     navContact: "Contact",
     heroTitle: "Rassul Kainazarov",
     heroLead:
-      "Mobile and AI product engineer shipping apps from blank repo to App Store, Google Play and production web.",
+      "Mobile, AI and full-stack product engineer shipping from blank repo to stores and production infrastructure.",
     heroBody:
-      "I build Flutter, Swift, React and AI-backed products with the release machinery around them: screenshots, ASO, payments, CI/CD, internal tools, App Store Connect, Google Play and Vercel.",
+      "I build Flutter, Swift, React and AI-backed products with the machinery around them: commerce backends, payments, CI/CD, internal tools, App Store Connect, Google Play and production web.",
     primaryCta: "View live work",
     secondaryCta: "Contact",
     liveLabel: "Live",
@@ -348,7 +371,7 @@ export const uiCopy = {
       "Mobile-first product engineering with backend, AI, release automation and distribution handled end to end.",
     resultsTitle: "Release Signals",
     resultsText:
-      "Numbers below come from the local App Store Connect, Google Play and Vercel project inventory used to build this portfolio.",
+      "A compact view of the live product, store and production web inventory represented in this portfolio.",
     contactTitle: "Let’s build something that ships.",
     contactText:
       "Available for product engineering roles and high-ownership mobile, AI and release automation work.",
@@ -364,9 +387,9 @@ export const uiCopy = {
     navContact: "Контакты",
     heroTitle: "Расул Кайназаров",
     heroLead:
-      "Mobile и AI product engineer: довожу приложения от пустого репозитория до App Store, Google Play и production web.",
+      "Mobile, AI и full-stack product engineer: довожу продукты от пустого репозитория до сторов и production infrastructure.",
     heroBody:
-      "Собираю продукты на Flutter, Swift, React и AI-инфраструктуре вместе с релизной частью: screenshots, ASO, payments, CI/CD, internal tools, App Store Connect, Google Play и Vercel.",
+      "Собираю продукты на Flutter, Swift, React и AI-инфраструктуре вместе с commerce backend, payments, CI/CD, internal tools, App Store Connect, Google Play и production web.",
     primaryCta: "Смотреть проекты",
     secondaryCta: "Связаться",
     liveLabel: "Live",
@@ -387,7 +410,7 @@ export const uiCopy = {
       "Mobile-first product engineering с backend, AI, release automation и distribution под ключ.",
     resultsTitle: "Release signals",
     resultsText:
-      "Цифры ниже взяты из локального инвентаря App Store Connect, Google Play и Vercel, который использовался для сборки портфолио.",
+      "Короткая сводка live-продуктов, store-релизов и production web, представленных в этом портфолио.",
     contactTitle: "Соберём продукт, который дойдёт до релиза.",
     contactText:
       "Открыт к product engineering ролям и задачам с высокой ответственностью в mobile, AI и release automation.",
