@@ -29,7 +29,6 @@ export const sceneImages = [
   "/assets/optimized/later-feed.png",
   "/assets/optimized/commanddeck-1.png",
   "/assets/optimized/priva-home.png",
-  "/assets/optimized/plushdex-feed.png",
   "/assets/optimized/krishaai-search-mobile.jpg",
   "/assets/optimized/grandmaster-home.png",
   "/assets/optimized/shoq-screenshot.jpg",
@@ -45,13 +44,13 @@ export const projects: Project[] = [
       "A production storefront for a professional cosmetics boutique in Aktobe, combining a branded shopping experience, live catalog, cart and checkout with an operations-ready commerce backend.",
     role: "Built the Next.js storefront, Medusa backend and admin, Paloma365/Kaspi catalog sync, SEO, deployment pipeline and production infrastructure.",
     stack: ["Next.js", "React", "Medusa v2", "PostgreSQL", "Redis", "Docker", "Coolify", "Paloma365", "Kaspi"],
-    proof: ["Live commerce at musebeauty.kz", "1,500+ products in production", "Inventory sync every 15 minutes"],
+    proof: ["Live commerce at musebeauty.kz", "1,500+ products in production"],
     ru: {
       headline: "Full-stack beauty commerce платформа с 1 500+ товарами и автоматической синхронизацией остатков.",
       summary:
         "Production-витрина для бутика профессиональной косметики в Актобе: брендовый shopping experience, живой каталог, корзина и checkout вместе с полноценным commerce backend.",
       role: "Собрал Next.js storefront, Medusa backend и admin, синхронизацию каталога Paloma365/Kaspi, SEO, deployment pipeline и production infrastructure.",
-      proof: ["Live commerce на musebeauty.kz", "1 500+ товаров в production", "Синхронизация остатков каждые 15 минут"],
+      proof: ["Live commerce на musebeauty.kz", "1 500+ товаров в production"],
     },
     status: "Live",
     category: "Flagship",
@@ -91,15 +90,15 @@ export const projects: Project[] = [
     headline: "iPhone-to-Mac remote with local networking, widgets, helper tooling and subscriptions.",
     summary:
       "A universal Apple-platform product that controls volume, media, app launch and keep-awake flows from iPhone to Mac over the local network.",
-    role: "Designed and built the iOS/macOS app, networking, StoreKit flow, helper architecture, website and App Store release pipeline.",
+    role: "Designed and built the iOS/macOS app, networking, StoreKit flow, website and App Store release pipeline.",
     stack: ["SwiftUI", "Swift", "Bonjour", "WebSocket", "StoreKit", "Widgets", "LaunchAgent", "Vercel"],
-    proof: ["App Store live", "Production marketing site", "Mac helper architecture"],
+    proof: ["App Store live", "Production marketing site"],
     ru: {
       headline: "iPhone-to-Mac remote с локальной сетью, виджетами, helper tooling и подписками.",
       summary:
         "Универсальный Apple-platform продукт: управление громкостью, медиа, запуском приложений и keep-awake сценариями с iPhone на Mac по локальной сети.",
-      role: "Спроектировал и собрал iOS/macOS app, networking, StoreKit flow, helper architecture, website и App Store release pipeline.",
-      proof: ["App Store live", "Production marketing site", "Mac helper architecture"],
+      role: "Спроектировал и собрал iOS/macOS app, networking, StoreKit flow, website и App Store release pipeline.",
+      proof: ["App Store live", "Production marketing site"],
     },
     status: "Live",
     category: "Systems",
@@ -153,7 +152,7 @@ export const projects: Project[] = [
     },
     status: "Live",
     category: "AI",
-    images: ["/assets/optimized/plushdex-feed.png", "/assets/optimized/plushdex-detail.png"],
+    images: [],
     accent: "#ff7ab6",
     links: [
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=space.meoa.plushdex" },
