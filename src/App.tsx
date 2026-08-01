@@ -541,7 +541,8 @@ function ContactSection({ lang }: { lang: Lang }) {
 export function App() {
   const [lang, setLang] = useState<Lang>(() => {
     const stored = window.localStorage.getItem("portfolio-lang");
-    return stored === "ru" || stored === "en" ? stored : "en";
+    if (stored === "ru" || stored === "en") return stored;
+    return navigator.language.toLowerCase().startsWith("ru") ? "ru" : "en";
   });
   const scrollProgress = useScrollProgress();
 
